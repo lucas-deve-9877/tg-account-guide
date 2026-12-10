@@ -69,3 +69,4 @@ Telegram 注册需要能收短信的手机号，国内号码经常收不到验�
 ---
 
 更多 TG 号：[美国 TG 号](https://github.com/lucas-deve-9877/tg-account-us) · [全部 TG 账号](https://nbid666.com/categories/telegram?utm_source=github&utm_medium=repo&utm_campaign=tg-guide)
+<p>完整买号说明：<a href=https://nbid666.com/blog/tg-account-buy-guide-2026>TG账号怎么买？各国价格和避坑（2026）</a></p>
